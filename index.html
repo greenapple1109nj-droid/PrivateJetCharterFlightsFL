@@ -1,0 +1,858 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Private Jet Charter Flights FL – West Palm Beach's premier private jet charter service. Book private flights, jet charter services, and charter aircraft with The Flight King. Call 561-363-3046."/>
+  <meta name="keywords" content="Private Jet Charter, Private Jet, Private Charter, Private Flight, Charter Flight, Private Plane, Business Jet Charter, Jet Charter Services, Air Charter Services, Charter Aircraft, Private Light Jets"/>
+  <title>Private Jet Charter Flights FL | The Flight King | West Palm Beach</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+
+  <style>
+    :root {
+      --gold: #c9a84c;
+      --gold-light: #e8c97a;
+      --navy: #0b1a2e;
+      --navy-mid: #122340;
+      --white: #f9f7f2;
+      --text: #1a1a2e;
+      --muted: #5a6272;
+      --link: #0000EE;
+      --border: #ddd;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Barlow', sans-serif;
+      background: var(--white);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    a { color: var(--link); text-decoration: underline; }
+    a:hover { color: #0033cc; }
+
+    /* ── HEADER / NAV ── */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(11,26,46,0.97);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 5%;
+      border-bottom: 1px solid rgba(201,168,76,0.3);
+    }
+
+    .logo img {
+      height: 52px;
+      width: auto;
+      display: block;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #d4cfc5;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    nav a:hover { color: var(--gold-light); }
+
+    .nav-cta {
+      background: var(--gold);
+      color: var(--navy) !important;
+      padding: 9px 20px;
+      border-radius: 2px;
+      text-decoration: none !important;
+      font-weight: 600;
+      letter-spacing: 1px;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--gold-light); }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      background:
+        linear-gradient(to bottom, rgba(11,26,46,0.72) 0%, rgba(11,26,46,0.55) 60%, rgba(11,26,46,0.85) 100%),
+        url('https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 140px 6% 80px;
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid rgba(201,168,76,0.5);
+      padding: 6px 18px;
+      margin-bottom: 28px;
+      border-radius: 1px;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.6rem, 6vw, 5.2rem);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.12;
+      max-width: 860px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 span { color: var(--gold); }
+
+    .hero p {
+      color: #d0cec9;
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      max-width: 620px;
+      margin-bottom: 44px;
+      font-weight: 300;
+    }
+
+    .hero-btns { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--navy);
+      padding: 15px 36px;
+      font-weight: 600;
+      font-size: 14px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: background 0.25s, transform 0.2s;
+      display: inline-block;
+    }
+    .btn-primary:hover { background: var(--gold-light); color: var(--navy); transform: translateY(-2px); }
+
+    .btn-outline {
+      border: 1px solid rgba(255,255,255,0.6);
+      color: #fff;
+      padding: 15px 36px;
+      font-weight: 500;
+      font-size: 14px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: border-color 0.25s, background 0.25s;
+      display: inline-block;
+    }
+    .btn-outline:hover { border-color: var(--gold); background: rgba(201,168,76,0.1); color: var(--gold); }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--navy);
+      color: #d4cfc5;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0;
+    }
+
+    .trust-item {
+      flex: 1 1 200px;
+      text-align: center;
+      padding: 26px 20px;
+      border-right: 1px solid rgba(255,255,255,0.08);
+    }
+    .trust-item:last-child { border-right: none; }
+
+    .trust-item strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .trust-item span { font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #8a96a8; }
+
+    /* ── SECTIONS ── */
+    section { padding: 90px 6%; }
+
+    .section-label {
+      font-size: 11px;
+      letter-spacing: 3.5px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.18;
+      margin-bottom: 20px;
+    }
+
+    .lead {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 680px;
+      margin-bottom: 40px;
+      font-weight: 300;
+    }
+
+    /* ── ABOUT ── */
+    .about { background: #fff; }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .about-image {
+      position: relative;
+    }
+
+    .about-image img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 2px;
+      display: block;
+    }
+
+    .about-image::before {
+      content: '';
+      position: absolute;
+      top: -16px; left: -16px;
+      right: 16px; bottom: 16px;
+      border: 2px solid var(--gold);
+      border-radius: 2px;
+      z-index: 0;
+    }
+
+    .about-image img { position: relative; z-index: 1; }
+
+    .about-content p { color: var(--muted); margin-bottom: 18px; }
+
+    .about-list {
+      list-style: none;
+      margin: 24px 0 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .about-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      color: var(--text);
+      font-size: 15px;
+    }
+
+    .about-list li::before {
+      content: '✦';
+      color: var(--gold);
+      font-size: 10px;
+      margin-top: 5px;
+      flex-shrink: 0;
+    }
+
+    /* ── SERVICES ── */
+    .services { background: var(--white); }
+
+    .services-inner { max-width: 1200px; margin: 0 auto; }
+
+    .services-header { text-align: center; margin-bottom: 60px; }
+    .services-header .lead { margin: 0 auto; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background: #fff;
+      border: 1px solid #e8e4dc;
+      padding: 36px 30px;
+      border-radius: 2px;
+      transition: box-shadow 0.3s, transform 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transition: transform 0.3s;
+    }
+
+    .service-card:hover { box-shadow: 0 10px 40px rgba(0,0,0,0.08); transform: translateY(-4px); }
+    .service-card:hover::after { transform: scaleX(1); }
+
+    .service-icon {
+      font-size: 32px;
+      margin-bottom: 18px;
+      display: block;
+    }
+
+    .service-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .service-card p { color: var(--muted); font-size: 15px; line-height: 1.7; }
+
+    /* ── WHY CHOOSE ── */
+    .why {
+      background: var(--navy);
+      color: #d4cfc5;
+    }
+
+    .why h2 { color: #fff; }
+    .why .section-label { color: var(--gold); }
+    .why .lead { color: #8a96a8; }
+
+    .why-inner { max-width: 1200px; margin: 0 auto; }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 32px;
+      margin-top: 50px;
+    }
+
+    .why-item {
+      padding: 32px 26px;
+      border: 1px solid rgba(201,168,76,0.18);
+      border-radius: 2px;
+      transition: border-color 0.3s;
+    }
+
+    .why-item:hover { border-color: var(--gold); }
+
+    .why-item .icon { font-size: 28px; margin-bottom: 16px; display: block; }
+
+    .why-item h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .why-item p { font-size: 14px; color: #8a96a8; line-height: 1.7; }
+
+    /* ── LOCATION ── */
+    .location { background: #fff; }
+
+    .location-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .location-content p { color: var(--muted); margin-bottom: 16px; }
+
+    .location-details {
+      margin: 28px 0 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .detail-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      font-size: 15px;
+    }
+
+    .detail-row .icon { font-size: 18px; flex-shrink: 0; margin-top: 2px; }
+
+    .detail-row strong { display: block; color: var(--navy); font-size: 13px; letter-spacing: 0.5px; }
+    .detail-row span, .detail-row a { color: var(--muted); }
+
+    .map-wrap {
+      border-radius: 2px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 6px 30px rgba(0,0,0,0.08);
+    }
+
+    .map-wrap iframe { display: block; }
+
+    /* ── BLOG EMBED ── */
+    .blog-section { background: var(--white); padding: 90px 6%; }
+
+    .blog-inner { max-width: 1200px; margin: 0 auto; }
+
+    .blog-header { text-align: center; margin-bottom: 50px; }
+
+    .blog-frame {
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      overflow: hidden;
+      box-shadow: 0 6px 30px rgba(0,0,0,0.07);
+    }
+
+    /* ── CTA BAND ── */
+    .cta-band {
+      background:
+        linear-gradient(135deg, rgba(11,26,46,0.93) 0%, rgba(18,35,64,0.96) 100%),
+        url('https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 100px 6%;
+    }
+
+    .cta-band h2 { color: #fff; max-width: 700px; margin: 0 auto 20px; }
+
+    .cta-band p {
+      color: #9ca8bb;
+      max-width: 540px;
+      margin: 0 auto 44px;
+      font-size: 1.05rem;
+    }
+
+    .cta-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy);
+      padding: 16px 40px;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 2px;
+      display: inline-block;
+      transition: background 0.25s;
+    }
+    .btn-gold:hover { background: var(--gold-light); color: var(--navy); }
+
+    .btn-white-outline {
+      border: 1px solid rgba(255,255,255,0.45);
+      color: #fff;
+      padding: 16px 40px;
+      font-weight: 500;
+      font-size: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 2px;
+      display: inline-block;
+      transition: border-color 0.25s;
+    }
+    .btn-white-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+    /* ── CLOSING QUESTION ── */
+    .closing {
+      background: var(--white);
+      padding: 80px 6%;
+      text-align: center;
+    }
+
+    .closing blockquote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+      color: var(--navy);
+      max-width: 820px;
+      margin: 0 auto;
+      font-weight: 600;
+      line-height: 1.3;
+      font-style: italic;
+    }
+
+    .closing blockquote span { color: var(--gold); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #06101e;
+      color: #6a7585;
+      padding: 50px 6% 30px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: space-between;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+
+    .footer-brand img { height: 44px; margin-bottom: 16px; }
+
+    .footer-brand p { font-size: 13px; max-width: 280px; line-height: 1.7; }
+
+    .footer-col h5 {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+
+    .footer-col ul li a {
+      color: #6a7585;
+      text-decoration: none;
+      font-size: 13px;
+      transition: color 0.2s;
+    }
+    .footer-col ul li a:hover { color: #d4cfc5; }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-top: 26px;
+      font-size: 12px;
+    }
+
+    .footer-bottom a { color: #6a7585; text-decoration: underline; }
+    .footer-bottom a:hover { color: var(--gold-light); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .about-grid, .location-inner { grid-template-columns: 1fr; }
+      .about-image { display: none; }
+    }
+
+    @media (max-width: 680px) {
+      nav { gap: 14px; }
+      nav a:not(.nav-cta) { display: none; }
+      .trust-item { flex: 1 1 45%; }
+      section { padding: 60px 5%; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<header>
+  <a href="https://www.theflightking.com/private-jet-charter-flights-palm-beach.html" class="logo" target="_blank" rel="noopener">
+    <img src="https://www.theflightking.com/wp-content/themes/flightking/images/logo.svg" alt="The Flight King – Private Jet Charter Flights FL" />
+  </a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#why">Why Us</a>
+    <a href="#location">Location</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:5613633046" class="nav-cta">✆ 561-363-3046</a>
+  </nav>
+</header>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="home">
+  <span class="hero-eyebrow">West Palm Beach, FL · Est. Excellence</span>
+  <h1>Fly Private.<br/><span>Your Journey. Your Terms.</span></h1>
+  <p>Private Jet Charter Flights FL delivers world-class charter flight experiences from West Palm Beach. When you demand more than ordinary travel, we deliver extraordinary.</p>
+  <div class="hero-btns">
+    <a href="https://www.theflightking.com/private-jet-charter-flights-palm-beach.html" class="btn-primary" target="_blank" rel="noopener">Book Your Charter</a>
+    <a href="tel:5613633046" class="btn-outline">Call 561-363-3046</a>
+  </div>
+</section>
+
+<!-- ═══ TRUST BAR ═══ -->
+<div class="trust-bar">
+  <div class="trust-item"><strong>24/7</strong><span>Availability</span></div>
+  <div class="trust-item"><strong>500+</strong><span>Aircraft Options</span></div>
+  <div class="trust-item"><strong>100%</strong><span>Safety Committed</span></div>
+  <div class="trust-item"><strong>1-Hr</strong><span>Charter Ready</span></div>
+  <div class="trust-item"><strong>5★</strong><span>Client Experience</span></div>
+</div>
+
+<!-- ═══ ABOUT ═══ -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1474302770737-173ee21bab63?auto=format&fit=crop&w=800&q=80" alt="Luxury private jet interior – Private Jet Charter FL"/>
+    </div>
+    <div class="about-content">
+      <span class="section-label">Who We Are</span>
+      <h2>West Palm Beach's Premier Private Charter Service</h2>
+      <p>At <strong>Private Jet Charter Flights FL</strong>, you don't just book a flight — you command the entire journey. We operate out of West Palm Beach, FL, serving discerning travelers, executives, and families who refuse to compromise on time, privacy, or comfort.</p>
+      <p>Whether you need a <a href="https://www.theflightking.com/private-jet-charter-flights-palm-beach.html">private jet rental</a> for a spontaneous weekend escape or a dedicated <strong>business jet charter</strong> for back-to-back executive meetings, our team arranges everything around your schedule — not ours.</p>
+
+      <ul class="about-list">
+        <li>No hidden fees — transparent, upfront charter pricing every time</li>
+        <li>Flexible departure times that adjust to your schedule</li>
+        <li>Access to thousands of private terminals nationwide</li>
+        <li>Vetted, FAA-certified pilots with exceptional safety records</li>
+        <li>Dedicated concierge support from booking to touchdown</li>
+        <li>Aircraft ranging from private light jets to ultra-long-range cabins</li>
+      </ul>
+
+      <a href="https://www.theflightking.com/private-jet-charter-flights-palm-beach.html" class="btn-primary" target="_blank" rel="noopener">Explore Our Fleet</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVICES ═══ -->
+<section class="services" id="services">
+  <div class="services-inner">
+    <div class="services-header">
+      <span class="section-label">What We Offer</span>
+      <h2>Complete Air Charter Services — All in One Place</h2>
+      <p class="lead">You deserve a flight experience built entirely around you. Here's exactly what our private jet and charter aircraft services include.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="service-icon">✈</span>
+        <h3>Private Jet Rental</h3>
+        <p>Rent a private jet on your terms — by the hour or the trip. You pick the aircraft, the route, and the timing. We handle every detail from preflight to arrival.</p>
+      </div>
+
+      <div class="service-card">
+        <span class="service-icon">💼</span>
+        <h3>Business Jet Charter</h3>
+        <p>Your boardroom doesn't have to stay on the ground. Conduct meetings at 45,000 feet with onboard Wi-Fi, private cabin space, and zero commercial airport delays.</p>
+      </div>
+
+      <div class="service-card">
+        <span class="service-icon">🌐</span>
+        <h3>Jet Charter Services</h3>
+        <p>Our full-service jet charter solutions cover domestic and international routes. Tell us where you need to go — we'll source the best aircraft and handle all logistics.</p>
+      </div>
+
+      <div class="service-card">
+        <span class="service-icon">🛩</span>
+        <h3>Private Light Jets</h3>
+        <p>Perfect for shorter regional routes, private light jets offer the same luxury experience at a more accessible price point. Ideal for quick hops between Florida cities or neighboring states.</p>
+      </div>
+
+      <div class="service-card">
+        <span class="service-icon">🏢</span>
+        <h3>Charter Aircraft</h3>
+        <p>From mid-size cabins to heavy aircraft, we give you access to thousands of charter aircraft options. Every plane in our network is fully certified, maintained, and ready to fly.</p>
+      </div>
+
+      <div class="service-card">
+        <span class="service-icon">🎯</span>
+        <h3>Empty Leg Flights</h3>
+        <p>Take advantage of discounted empty leg deals on select routes. You get the same premium private flight experience at a fraction of the standard charter cost.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY CHOOSE ═══ -->
+<section class="why" id="why">
+  <div class="why-inner">
+    <span class="section-label">Why Choose Us</span>
+    <h2>The Flight King Difference</h2>
+    <p class="lead">Dozens of charter services exist. Here's why top executives, celebrities, and discerning travelers in South Florida consistently choose us.</p>
+
+    <div class="why-grid">
+      <div class="why-item">
+        <span class="icon">🔒</span>
+        <h4>Privacy Guaranteed</h4>
+        <p>Your passenger list, itinerary, and destinations stay completely confidential. No shared terminals, no crowded gates — just you and your party.</p>
+      </div>
+      <div class="why-item">
+        <span class="icon">⚡</span>
+        <h4>On-Demand Departures</h4>
+        <p>Book a private charter flight with as little as one hour's notice on many routes. Your schedule drives the flight — not the airline timetable.</p>
+      </div>
+      <div class="why-item">
+        <span class="icon">🛡</span>
+        <h4>Uncompromising Safety</h4>
+        <p>Every aircraft we charter meets FAA Part 135 certification standards. We independently verify each operator's safety ratings before you ever step aboard.</p>
+      </div>
+      <div class="why-item">
+        <span class="icon">🌟</span>
+        <h4>White-Glove Concierge</h4>
+        <p>Ground transport, catering, hotel arrangements, customs facilitation — your personal concierge handles every element of your trip end-to-end.</p>
+      </div>
+      <div class="why-item">
+        <span class="icon">💰</span>
+        <h4>Transparent Pricing</h4>
+        <p>The price you see is the price you pay. No surprise fuel surcharges, no hidden handling fees. Just honest, competitive private flight pricing from day one.</p>
+      </div>
+      <div class="why-item">
+        <span class="icon">🌍</span>
+        <h4>Worldwide Access</h4>
+        <p>Fly to thousands of airports worldwide — including remote destinations that commercial airlines simply don't serve. Your destination, your runway.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ LOCATION ═══ -->
+<section class="location" id="location">
+  <div class="location-inner">
+    <div class="location-content">
+      <span class="section-label">Find Us</span>
+      <h2>Located in the Heart of West Palm Beach, FL</h2>
+      <p>West Palm Beach is one of Florida's premier aviation hubs — and that's exactly why we're here. You get direct access to Palm Beach International Airport (PBI) plus dozens of nearby private FBOs, making your <strong>private charter</strong> departure seamless from the moment you arrive.</p>
+      <p>Whether you're flying to Miami, New York, the Bahamas, or across the Atlantic, our West Palm Beach location puts South Florida's most coveted destinations within effortless reach.</p>
+
+      <div class="location-details">
+        <div class="detail-row">
+          <span class="icon">📍</span>
+          <div>
+            <strong>Address</strong>
+            <span>174 S Rosemary Ave, West Palm Beach, FL 33401</span>
+          </div>
+        </div>
+        <div class="detail-row">
+          <span class="icon">📞</span>
+          <div>
+            <strong>Phone</strong>
+            <a href="tel:5613633046">561-363-3046</a>
+          </div>
+        </div>
+        <div class="detail-row">
+          <span class="icon">🌐</span>
+          <div>
+            <strong>Website</strong>
+            <a href="https://www.theflightking.com/private-jet-charter-flights-palm-beach.html" target="_blank" rel="noopener">theflightking.com</a>
+          </div>
+        </div>
+        <div class="detail-row">
+          <span class="icon">🕐</span>
+          <div>
+            <strong>Availability</strong>
+            <span>24 hours a day, 7 days a week</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="tel:5613633046" class="btn-primary">Call to Book Now</a>
+    </div>
+
+    <div class="map-wrap" id="contact">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3564.082758313806!2d-80.0570383!3d26.709803!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d8d746a5224e79%3A0x365ebbb7702d08d3!2sPrivate%20Jet%20Charter%20Flights%20FL!5e0!3m2!1sen!2s!4v1776240875023!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ BLOG EMBED ═══ -->
+<section class="blog-section">
+  <div class="blog-inner">
+    <div class="blog-header">
+      <span class="section-label">Latest Updates</span>
+      <h2>From Our Aviation Blog</h2>
+      <p class="lead" style="margin:0 auto;">Stay informed on private aviation news, travel tips, empty leg deals, and charter insights from the Flight King team.</p>
+    </div>
+    <div class="blog-frame">
+      <iframe src="https://palmbeach00.blogspot.com/" width="100%" height="600" frameborder="0" title="Private Jet Charter Palm Beach Blog" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA BAND ═══ -->
+<section class="cta-band">
+  <span class="section-label" style="color:var(--gold);">Ready to Fly?</span>
+  <h2>Your Private Jet Is Standing By</h2>
+  <p>Skip the security lines, the middle seats, and the delays. Charter your private flight today and experience what truly first-class travel feels like.</p>
+  <div class="cta-btns">
+    <a href="https://www.theflightking.com/private-jet-charter-flights-palm-beach.html" class="btn-gold" target="_blank" rel="noopener">Book Online Now</a>
+    <a href="tel:5613633046" class="btn-white-outline">Call 561-363-3046</a>
+  </div>
+</section>
+
+<!-- ═══ CLOSING QUESTION ═══ -->
+<section class="closing">
+  <blockquote>
+    "If your time is worth protecting, your comfort matters, and your destination is non-negotiable — <span>why are you still flying commercial?"</span>
+  </blockquote>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="https://www.theflightking.com/wp-content/themes/flightking/images/logo.svg" alt="The Flight King Logo"/>
+      <p>Private Jet Charter Flights FL — West Palm Beach's most trusted air charter service. Luxury, privacy, and precision on every flight.</p>
+    </div>
+
+    <div class="footer-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="https://www.theflightking.com/private-jet-charter-flights-palm-beach.html">Private Jet Rental</a></li>
+        <li><a href="https://www.theflightking.com/private-jet-charter-flights-palm-beach.html">Business Jet Charter</a></li>
+        <li><a href="https://www.theflightking.com/private-jet-charter-flights-palm-beach.html">Jet Charter Services</a></li>
+        <li><a href="https://www.theflightking.com/private-jet-charter-flights-palm-beach.html">Charter Aircraft</a></li>
+        <li><a href="https://www.theflightking.com/private-jet-charter-flights-palm-beach.html">Private Light Jets</a></li>
+        <li><a href="https://www.theflightking.com/private-jet-charter-flights-palm-beach.html">Air Charter Services</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Choose Us</a></li>
+        <li><a href="#location">Our Location</a></li>
+        <li><a href="https://palmbeach00.blogspot.com/" target="_blank" rel="noopener">Our Blog</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:5613633046">561-363-3046</a></li>
+        <li><a href="https://www.google.com/maps/search/174+S+Rosemary+Ave+West+Palm+Beach+FL+33401" target="_blank" rel="noopener">174 S Rosemary Ave</a></li>
+        <li><a>West Palm Beach, FL 33401</a></li>
+        <li><a href="https://www.theflightking.com/private-jet-charter-flights-palm-beach.html" target="_blank" rel="noopener">theflightking.com</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2025 Private Jet Charter Flights FL · <a href="https://www.theflightking.com/private-jet-charter-flights-palm-beach.html" target="_blank" rel="noopener">The Flight King</a> · All Rights Reserved.</span>
+    <span>174 S Rosemary Ave, West Palm Beach, FL 33401 · <a href="tel:5613633046">561-363-3046</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
